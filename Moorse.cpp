@@ -13,7 +13,6 @@
  *      TreeNode(int val) : data(val) , left(nullptr) , right(nullptr) {}
  * };
  **/
-
 class Solution {
 public:
     vector<int> getInorder(TreeNode* root) {
