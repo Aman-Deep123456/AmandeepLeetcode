@@ -2,7 +2,9 @@ class Solution {
 public:
     int maxSumAfterPartitioning(vector<int>& arr, int k) {
         int n = arr.size();
+
         vector<int>dp(n+1, 0);
+
         for(int ind = n-1; ind>=0; ind--){
             int maxi = INT_MIN;
             int maxAns = INT_MIN;
