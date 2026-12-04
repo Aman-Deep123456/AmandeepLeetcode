@@ -32,7 +32,9 @@ public:
                 minCost = min(cost, minCost);
             }
         }
+
          dp[i] = minCost ; 
+        
         }
         return dp[0]-1;
     }
