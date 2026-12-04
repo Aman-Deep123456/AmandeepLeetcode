@@ -11,9 +11,9 @@ int reverse(int x){
      rev=rev*10+n;
     x=x/10;
     }
-   
 
 return rev;
+
 }
 
 // Brute Force Approach
