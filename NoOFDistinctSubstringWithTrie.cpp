@@ -15,6 +15,8 @@ class Node{
         }
 };
 
+
+
 class Solution{	
 	public:
 		int countDistinctSubstring(string word){
