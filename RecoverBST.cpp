@@ -30,7 +30,8 @@ class Solution {
                 first = prev;
                 middle = root;
             }
-            else{
+            else
+            {
                 last = root ;
             }
           }
