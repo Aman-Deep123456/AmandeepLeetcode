@@ -18,7 +18,14 @@ class Solution {
          return dp[i][j] =  mini;
         
     }
-    
+    void returnMaximum(vector<int>& cuts){
+        int max = 0;
+        for(int i=0; i<=n; i++){
+            if(cuts[i] > max){
+                max - cuts[i];
+            }
+        }
+    }
 public:
     int minCost(int n, vector<int>& cuts) {
         sort(cuts.begin(), cuts.end());
