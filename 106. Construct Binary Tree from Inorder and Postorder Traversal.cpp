@@ -26,8 +26,7 @@ private :
          int numsLeft = inRoot-inStart;
          root->left = buildTree(postorder, postStart, postStart+numsLeft-1, inorder, inStart, inRoot-1, hashMap);
          root->right = buildTree(postorder, postStart+numsLeft, postEnd-1, inorder, inRoot+1, inEnd, hashMap);
-         return root;
-        
+         return root; 
     }
     
 public:
