@@ -14,6 +14,7 @@
 class Solution {
 private:
     TreeNode* buildTree(vector<int>& preorder, int& i, int bound){
+
         if(i == preorder.size() || preorder[i] > bound){
             return NULL;
         }
@@ -21,6 +22,7 @@ private:
         root->left = buildTree(preorder, i, root->val);
         root->right = buildTree(preorder, i, bound);
         return root;
+        
     }
 public:
     TreeNode* bstFromPreorder(vector<int>& preorder) {
