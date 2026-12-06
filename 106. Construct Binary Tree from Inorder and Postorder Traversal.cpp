@@ -17,6 +17,7 @@
  * };
  */
 class Solution {
+    
 private :
     TreeNode* buildTree(vector<int>& postorder, int postStart, int postEnd, vector<int>& inorder, int inStart, int inEnd, map<int,int>& hashMap){
          if(postStart > postEnd || inStart > inEnd) return NULL;
