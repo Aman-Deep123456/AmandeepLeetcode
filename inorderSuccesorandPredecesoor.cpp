@@ -16,6 +16,7 @@
  **/
 
 class Solution{
+    
     private :
         int findSucc(TreeNode* root, int key){
             int succ = -1 ;
