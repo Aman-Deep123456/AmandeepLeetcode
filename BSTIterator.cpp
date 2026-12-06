@@ -23,7 +23,9 @@ class BSTIterator {
            stack<TreeNode *>st;
 public:
     BSTIterator(TreeNode* root) {
+
         pushAll(root);
+        
     }
     
     int next() {
