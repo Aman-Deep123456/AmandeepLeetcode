@@ -10,6 +10,7 @@ public:
         int left=0;
         int right=height.size()-1;
         int maxwater=0;
+
         while(left<right){
             
             int w = right-left;
@@ -18,6 +19,7 @@ public:
 
             maxwater=max(area,maxwater);
             if(height[left]<height[right])
+            
               left++;
 
            else if(height[right]<height[left])
