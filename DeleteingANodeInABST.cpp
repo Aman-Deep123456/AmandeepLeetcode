@@ -23,9 +23,11 @@ class Solution {
               if(root->left == NULL){
                 return root->right;
               }
+
               if(root->right == NULL){
                 return root->left;
               }
+              
               TreeNode* rightNode = root->right;
               TreeNode* lastRight = findRight(root->left);
               lastRight->right = rightNode;
