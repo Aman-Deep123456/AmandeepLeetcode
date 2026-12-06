@@ -79,6 +79,7 @@ public:
        TreeNode* curr = root;
        
        while(curr!=NULL){
+        
         if(curr->left!=NULL){
         TreeNode* prev = curr->left ;
 
