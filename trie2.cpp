@@ -3,6 +3,7 @@
 using namespace std;
 
 class Node {
+    
 public:
     Node* links[26];
     int cntEndWith = 0;
