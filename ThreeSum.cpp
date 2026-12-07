@@ -9,6 +9,7 @@
  * Note: The returned array must be malloced, assume caller calls free().
  */
 int* twoSum(int* numbers, int numbersSize, int target, int* returnSize){
+    
     static int result[2]; // To store the result indices
     int left = 0;
     int right = numbersSize - 1;
