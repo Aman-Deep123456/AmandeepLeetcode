@@ -62,8 +62,6 @@ private:
 
 public:
     int maxSumBST(TreeNode* root) {
-
         return findLargest(root).maxSum;
-        
     }
 };
